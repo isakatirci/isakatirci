@@ -63,5 +63,5 @@ When I'm not coding, I enjoy **bodybuilding**, playing **chess**, reading, and k
 
 *   **Portfolio:** [isakatirci.com.tr](https://isakatirci.com.tr/)
 *   **LinkedIn:** [linkedin.com/in/isakatirci2022](https://www.linkedin.com/in/isakatirci2022)
-*   **Email:** isakatirci2024@gmail.com
+*   **Email:** ce.isakatirci@gmail.com
 
